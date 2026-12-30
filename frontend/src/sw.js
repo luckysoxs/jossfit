@@ -34,7 +34,7 @@ self.addEventListener('message', (event) => {
   if (type === 'REST_TIMER_START') {
     if (restTimerTimeout) clearTimeout(restTimerTimeout)
     restTimerTimeout = setTimeout(() => {
-      self.registration.showNotification('JOSSFITness', {
+      self.registration.showNotification('JOSSFIT', {
         body: '¡Descanso terminado! Hora de la siguiente serie 💪',
         icon: '/icon-192x192.png',
         badge: '/icon-96x96.png',
@@ -55,7 +55,7 @@ self.addEventListener('message', (event) => {
   if (type === 'CARDIO_TIMER_START') {
     if (cardioTimerTimeout) clearTimeout(cardioTimerTimeout)
     cardioTimerTimeout = setTimeout(() => {
-      self.registration.showNotification('JOSSFITness', {
+      self.registration.showNotification('JOSSFIT', {
         body: body || '¡Cambio de intervalo!',
         icon: '/icon-192x192.png',
         badge: '/icon-96x96.png',
@@ -76,7 +76,7 @@ self.addEventListener('message', (event) => {
 // Push notification handler
 self.addEventListener('push', (event) => {
   const data = event.data?.json() || {}
-  const title = data.title || 'JOSSFITness'
+  const title = data.title || 'JOSSFIT'
   const url = data.url || '/'
   const options = {
     body: data.body || '',

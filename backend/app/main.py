@@ -336,7 +336,7 @@ async def send_sleep_reminders():
                     db.commit()
                     send_push_to_user(
                         db, user.id,
-                        "JOSSFITness 😴",
+                        "JOSSFIT 😴",
                         "No has registrado tu sueño de hoy. ¡Registralo para un mejor seguimiento!",
                         "/sleep",
                     )
@@ -367,7 +367,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title=settings.APP_NAME,
     version="1.0.0",
-    description="JOSSFITness – Plataforma de entrenamiento, salud y rendimiento",
+    description="JOSSFIT – Plataforma de entrenamiento, salud y rendimiento",
     lifespan=lifespan,
 )
 

@@ -22,7 +22,7 @@ export default function TermsAndConditions() {
         <section>
           <h2 className="text-base font-bold text-gray-800 dark:text-white mb-2">1. Aceptación de los Términos</h2>
           <p>
-            Al registrarte y utilizar JOSSFITness, aceptas estos Términos y Condiciones en su totalidad.
+            Al registrarte y utilizar JOSSFIT, aceptas estos Términos y Condiciones en su totalidad.
             Si no estás de acuerdo, no deberás utilizar la aplicación.
           </p>
         </section>
@@ -30,12 +30,12 @@ export default function TermsAndConditions() {
         <section>
           <h2 className="text-base font-bold text-gray-800 dark:text-white mb-2">2. Naturaleza del Servicio</h2>
           <p>
-            JOSSFITness es una <strong>herramienta de guía y seguimiento de entrenamiento físico</strong>.
+            JOSSFIT es una <strong>herramienta de guía y seguimiento de entrenamiento físico</strong>.
             La app genera rutinas de ejercicio basadas en los datos proporcionados por el usuario y algoritmos
             de programación de entrenamiento.
           </p>
           <p className="mt-2">
-            <strong>JOSSFITness NO es un servicio médico, de diagnóstico ni de prescripción.</strong> Las
+            <strong>JOSSFIT NO es un servicio médico, de diagnóstico ni de prescripción.</strong> Las
             rutinas generadas, incluyendo las adaptadas a condiciones médicas (modo adaptativo), son
             orientativas y no sustituyen la opinión de un profesional de la salud.
           </p>
@@ -68,7 +68,7 @@ export default function TermsAndConditions() {
         <section>
           <h2 className="text-base font-bold text-gray-800 dark:text-white mb-2">5. Datos Personales y Médicos</h2>
           <p>
-            JOSSFITness recopila datos personales (nombre, email, datos físicos) y opcionalmente datos
+            JOSSFIT recopila datos personales (nombre, email, datos físicos) y opcionalmente datos
             de salud (condiciones médicas, medicamentos, limitaciones) para personalizar la experiencia.
           </p>
           <ul className="list-disc pl-5 space-y-1 mt-2">
@@ -81,7 +81,7 @@ export default function TermsAndConditions() {
         <section>
           <h2 className="text-base font-bold text-gray-800 dark:text-white mb-2">6. Limitación de Responsabilidad</h2>
           <p>
-            JOSSFITness, sus creadores, administradores y colaboradores <strong>no son responsables</strong> por:
+            JOSSFIT, sus creadores, administradores y colaboradores <strong>no son responsables</strong> por:
           </p>
           <ul className="list-disc pl-5 space-y-1 mt-2">
             <li>Lesiones o daños resultantes del uso de las rutinas generadas.</li>
@@ -90,7 +90,7 @@ export default function TermsAndConditions() {
             <li>El uso inadecuado de la aplicación o la omisión de información médica relevante.</li>
           </ul>
           <p className="mt-2">
-            El uso de JOSSFITness es bajo la <strong>total responsabilidad del usuario</strong>.
+            El uso de JOSSFIT es bajo la <strong>total responsabilidad del usuario</strong>.
           </p>
         </section>
 
@@ -108,7 +108,7 @@ export default function TermsAndConditions() {
         <section>
           <h2 className="text-base font-bold text-gray-800 dark:text-white mb-2">8. Propiedad Intelectual</h2>
           <p>
-            Todo el contenido de JOSSFITness (diseño, código, algoritmos, marca) es propiedad de sus
+            Todo el contenido de JOSSFIT (diseño, código, algoritmos, marca) es propiedad de sus
             creadores. No está permitida la reproducción, distribución o modificación sin autorización.
           </p>
         </section>
@@ -123,7 +123,7 @@ export default function TermsAndConditions() {
 
         <div className="pt-4 border-t border-gray-200 dark:border-gray-700">
           <p className="text-xs text-gray-400 text-center">
-            JOSSFITness - Plataforma de Entrenamiento, Salud y Rendimiento
+            JOSSFIT - Plataforma de Entrenamiento, Salud y Rendimiento
           </p>
         </div>
       </div>

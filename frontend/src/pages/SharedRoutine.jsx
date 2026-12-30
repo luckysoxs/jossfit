@@ -67,7 +67,7 @@ export default function SharedRoutine() {
       <div className="w-full max-w-sm">
         <div className="text-center mb-6">
           <Flame size={40} className="text-brand-500 mx-auto mb-2" />
-          <h1 className="text-2xl font-bold">JOSSFITness</h1>
+          <h1 className="text-2xl font-bold">JOSSFIT</h1>
         </div>
 
         {error && (

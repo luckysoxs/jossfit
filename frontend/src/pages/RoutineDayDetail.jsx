@@ -1358,7 +1358,7 @@ export default function RoutineDayDetail() {
         <ShareCardModal
           card={shareCard}
           onClose={() => setShareCard(null)}
-          filename={shareCard.kind === 'pr' ? 'jossfitness-pr.png' : 'jossfitness-entreno.png'}
+          filename={shareCard.kind === 'pr' ? 'jossfit-pr.png' : 'jossfit-entreno.png'}
           shareText={shareCard.kind === 'pr'
             ? `Nuevo PR: ${shareCard.exerciseName} ${shareCard.weight} ${shareCard.unit} x ${shareCard.reps}`
             : `Entreno completado: ${shareCard.title}`}

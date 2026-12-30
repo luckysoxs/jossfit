@@ -42,7 +42,7 @@ def register(data: UserCreate, db: Session = Depends(get_db)):
         send_push_to_admins(
             db,
             title="Nuevo usuario registrado",
-            body=f"{user.name} se acaba de registrar en JOSSFITness",
+            body=f"{user.name} se acaba de registrar en JOSSFIT",
             url="/admin",
         )
     except Exception:

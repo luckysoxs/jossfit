@@ -1,7 +1,7 @@
 """Medical rules engine for adaptive routine generation.
 
 Implements all 15 pathologies, 7 medication categories, and mobility
-limitation substitutions from the JOSSFITness clinical ruleset.
+limitation substitutions from the JOSSFIT clinical ruleset.
 """
 
 # ── Pathology Rules ─────────────────────────────────────────────
@@ -581,13 +581,13 @@ def get_disclaimer(risk_level: str) -> str | None:
         return (
             "IMPORTANTE: Tu perfil de salud requiere supervisión médica presencial "
             "para realizar esta rutina. Consulta con tu médico antes de iniciar. "
-            "JOSSFITness es una guía, no sustituye la opinión profesional médica."
+            "JOSSFIT es una guía, no sustituye la opinión profesional médica."
         )
     if risk_level in ("alto", "medio"):
         return (
             "Esta rutina ha sido adaptada a tus condiciones de salud. "
             "Consulta con tu médico antes de iniciar cualquier programa de ejercicio. "
-            "JOSSFITness es una guía, no sustituye la opinión profesional médica."
+            "JOSSFIT es una guía, no sustituye la opinión profesional médica."
         )
     return None
 
