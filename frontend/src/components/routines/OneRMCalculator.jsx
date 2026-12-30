@@ -34,7 +34,7 @@ export default function OneRMCalculator({ exercise, onClose }) {
   return (
     <div className="fixed inset-0 bg-black/60 flex items-end sm:items-center justify-center z-50" onClick={onClose}>
       <div
-        className="bg-white dark:bg-gray-900 w-full max-w-md rounded-t-2xl sm:rounded-2xl max-h-[90vh] overflow-y-auto"
+        className="bg-white dark:bg-gray-900 w-full max-w-md rounded-t-2xl sm:rounded-2xl max-h-[90%] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}

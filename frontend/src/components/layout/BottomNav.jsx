@@ -9,6 +9,9 @@ import {
   User,
 } from 'lucide-react'
 
+const escribiendo = () =>
+  document.activeElement?.matches('input, textarea, select, [contenteditable="true"]') ?? false
+
 export default function BottomNav() {
   const { notifications, support } = useUnread()
   const [keyboardOpen, setKeyboardOpen] = useState(false)
@@ -18,11 +21,23 @@ export default function BottomNav() {
     const vv = window.visualViewport
     if (!vv) return
 
+    // En la app instalada de iPhone el teclado encoge tambien innerHeight, asi
+    // que se compara contra la altura maxima vista en esta orientacion.
+    let ancho = window.innerWidth
+    let alturaMaxima = window.innerHeight
+
     const onResize = () => {
-      // If the visual viewport is significantly smaller than the window,
-      // the keyboard is open (threshold: 150px to avoid false positives)
-      const isOpen = window.innerHeight - vv.height > 150
-      setKeyboardOpen(isOpen)
+      if (window.innerWidth !== ancho) {
+        ancho = window.innerWidth
+        alturaMaxima = window.innerHeight
+      }
+      alturaMaxima = Math.max(alturaMaxima, window.innerHeight)
+
+      // Umbral de 150px para no confundir las barras del navegador. Si la
+      // ventana misma se achico, solo cuenta como teclado al estar escribiendo.
+      const tapado = window.innerHeight - vv.height > 150
+      const encogida = alturaMaxima - vv.height > 150
+      setKeyboardOpen(tapado || (encogida && escribiendo()))
     }
 
     vv.addEventListener('resize', onResize)
@@ -41,7 +56,7 @@ export default function BottomNav() {
   if (keyboardOpen) return null
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 z-50 pb-safe transition-colors duration-300">
+    <nav className="fixed bottom-0 left-0 right-0 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 z-40 pb-safe transition-colors duration-300">
       <div className="flex justify-around items-center h-16 max-w-lg mx-auto">
         {navItems.map(({ to, icon: Icon, label, tour, badge }) => (
           <NavLink
